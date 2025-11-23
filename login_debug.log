@@ -1,0 +1,443 @@
+[2025-10-13 13:55:33] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-13 13:58:05] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-13 14:00:53] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-13 14:04:20] LOGIN: user_id=17 email=keira@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"17","fullname":"Super Admin","role":"admin"}
+
+[2025-10-13 14:08:06] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-13 14:23:02] LOGIN: user_id=17 email=keira@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"17","fullname":"Super Admin","role":"admin"}
+
+[2025-10-13 14:26:48] LOGIN: user_id=17 email=keira@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"17","fullname":"Super Admin","role":"admin"}
+
+[2025-10-13 14:28:50] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-13 14:32:51] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-13 17:28:21] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-13 17:31:55] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 07:46:45] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 07:48:08] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 07:49:22] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 07:51:59] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 07:52:18] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 08:12:45] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 08:19:26] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 08:46:51] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 08:47:30] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 08:52:40] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 09:00:23] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 09:02:51] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 12:42:56] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 13:46:24] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 16:04:02] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 16:04:33] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-14 16:13:46] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-15 07:18:26] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-15 08:08:42] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-15 08:59:43] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-15 09:18:43] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-15 11:00:12] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-15 11:01:29] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-15 11:03:13] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-15 11:06:16] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-15 11:20:10] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-15 11:22:31] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-15 11:26:30] LOGIN: user_id=25 email=Jossy@gmail.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"25","fullname":"King Jossy","role":"doctor"}
+
+[2025-10-15 11:29:24] LOGIN: user_id=5 email=isaac123@gmail.com role=patient -> redirect=/Totoward/dashboards/patient_dashboard.php
+SESSION: {"user_id":"5","fullname":"Akibaho Isaac","role":"patient"}
+
+[2025-10-15 11:30:51] LOGIN: user_id=5 email=isaac123@gmail.com role=patient -> redirect=/Totoward/dashboards/patient_dashboard.php
+SESSION: {"user_id":"5","fullname":"Akibaho Isaac","role":"patient"}
+
+[2025-10-15 12:12:21] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-18 09:17:17] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-20 06:10:48] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","role":"admin","fullname":"TUMWESIGYE STUART"}
+
+[2025-10-20 06:23:05] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 06:24:33] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","role":"admin","fullname":"TUMWESIGYE STUART"}
+
+[2025-10-20 06:26:49] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","role":"admin","fullname":"TUMWESIGYE STUART"}
+
+[2025-10-20 06:43:05] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","role":"admin","fullname":"TUMWESIGYE STUART"}
+
+[2025-10-20 06:46:27] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 07:03:10] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 07:20:53] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 07:53:50] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","role":"admin","fullname":"TUMWESIGYE STUART"}
+
+[2025-10-20 08:00:59] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 08:03:15] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 08:09:08] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 08:14:06] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 08:15:01] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 08:19:24] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","role":"nurse","fullname":"Muni Joshua"}
+
+[2025-10-20 09:49:55] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","role":"admin","fullname":"TUMWESIGYE STUART"}
+
+[2025-10-20 09:54:12] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-20 09:54:34] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-20 09:55:15] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-20 10:08:10] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-20 13:33:25] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-20 13:38:49] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-20 13:55:24] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-20 14:06:24] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-20 16:43:17] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-20 16:44:36] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-20 16:46:26] LOGIN: user_id=29 email=elia@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"29","fullname":"Tukamwesiga Elia","role":"nurse"}
+
+[2025-10-20 17:01:37] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-20 17:05:28] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-20 17:09:00] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-20 18:58:08] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-20 19:30:29] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-20 19:51:37] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-21 15:56:11] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-21 16:06:56] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-21 16:17:22] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-21 16:24:13] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-21 16:48:12] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-21 16:53:32] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 09:29:58] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 09:33:52] LOGIN: user_id=17 email=keira@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"17","fullname":"Super Admin","role":"admin"}
+
+[2025-10-22 09:43:56] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-22 11:52:47] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 11:56:57] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-22 12:00:25] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 12:01:06] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-22 12:02:34] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 12:04:31] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-22 12:06:46] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 12:07:41] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-22 12:08:49] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 12:09:16] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 12:10:15] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-22 12:12:31] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 12:16:07] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 12:18:43] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-22 12:19:01] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 12:20:19] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-22 12:22:23] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-22 12:26:44] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-22 12:33:03] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-22 13:00:26] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 13:06:57] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 13:07:28] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-22 13:17:38] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 13:47:50] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 13:53:56] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 15:40:49] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-22 15:41:41] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-22 15:42:23] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-22 15:51:04] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-22 18:29:09] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 06:01:06] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 06:11:23] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-23 06:29:22] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-23 06:30:26] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+
+[2025-10-23 06:34:08] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-23 08:46:18] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 09:22:59] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 09:26:52] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-23 09:28:21] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 09:29:02] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-23 09:39:16] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 09:39:37] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-23 09:41:15] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+
+[2025-10-23 09:45:01] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 09:54:14] LOGIN: user_id=28 email=yawe@gmal.com -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 09:54:42] LOGIN: user_id=9 email=jushoa@gmail.com -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"doctor"}
+
+[2025-10-23 09:54:55] LOGIN: user_id=9 email=jushoa@gmail.com -> redirect=/Totoward/dashboards/nurse_dashboard.php
+SESSION: {"user_id":"9","fullname":"Muni Joshua","role":"doctor"}
+
+[2025-10-23 09:55:12] LOGIN: user_id=28 email=yawe@gmal.com -> redirect=/Totoward/dashboards/doctor_dashboard.php
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 09:56:06] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"doctor"}
+
+[2025-10-23 09:56:30] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com -> redirect=/Totoward/dashboards/admin_dashboard.php
+SESSION: {"user_id":"2","fullname":"TUMWESIGYE STUART","role":"doctor"}
+
+[2025-10-23 09:59:51] LOGIN: user_id=28 email=yawe@gmal.com -> redirect=/Totoward/index.php?error=Invalid role
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 10:00:50] LOGIN: user_id=28 email=yawe@gmal.com -> redirect=
+SESSION: {"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+
+[2025-10-23 10:05:30] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> SESSION={"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+[2025-10-23 10:05:40] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> SESSION={"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+[2025-10-23 10:06:21] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-10-23 10:09:35] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-10-23 10:11:04] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-10-23 10:12:13] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-10-23 10:12:47] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> SESSION={"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+[2025-10-23 10:13:20] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> SESSION={"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+[2025-10-23 10:23:47] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> SESSION={"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+[2025-10-23 10:24:03] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> SESSION={"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+[2025-10-23 10:25:09] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-10-23 10:28:40] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> SESSION={"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+[2025-10-23 10:30:38] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> SESSION={"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+[2025-10-23 10:31:39] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> SESSION={"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+[2025-10-23 10:35:12] LOGIN: user_id=28 email=yawe@gmal.com role=doctor -> SESSION={"user_id":"28","fullname":"Yawe Mathew","role":"doctor"}
+[2025-10-23 11:48:40] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-10-23 11:50:23] LOGIN: user_id=31 email=derrick@gmail.com role=doctor -> SESSION={"user_id":"31","fullname":"Tuwe derrick","role":"doctor"}
+[2025-10-23 11:50:58] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> SESSION={"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+[2025-10-23 11:52:29] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-10-27 15:37:47] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> SESSION={"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+[2025-11-05 08:41:06] LOGIN: user_id=31 email=derrick@gmail.com role=doctor -> SESSION={"user_id":"31","fullname":"Tuwe derrick","role":"doctor"}
+[2025-11-05 10:43:14] LOGIN: user_id=31 email=derrick@gmail.com role=doctor -> SESSION={"user_id":"31","fullname":"Tuwe derrick","role":"doctor"}
+[2025-11-05 10:44:10] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> SESSION={"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+[2025-11-05 10:45:07] LOGIN: user_id=31 email=derrick@gmail.com role=doctor -> SESSION={"user_id":"31","fullname":"Tuwe derrick","role":"doctor"}
+[2025-11-05 10:46:46] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-11-05 10:51:39] LOGIN: user_id=29 email=elia@gmail.com role=nurse -> SESSION={"user_id":"29","fullname":"Tukamwesiga Elia","role":"nurse"}
+[2025-11-05 10:52:52] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-11-05 10:55:12] LOGIN: user_id=32 email=besigyeherbert@gmail.com role=nurse -> SESSION={"user_id":"32","fullname":"besigye herbert","role":"nurse"}
+[2025-11-05 10:55:56] LOGIN: user_id=2 email=stuarttumwesigye@gmail.com role=admin -> SESSION={"user_id":"2","fullname":"TUMWESIGYE STUART","role":"admin"}
+[2025-11-05 10:57:38] LOGIN: user_id=33 email=robert@gmail.com role=doctor -> SESSION={"user_id":"33","fullname":"mwesigye robert","role":"doctor"}
+[2025-11-05 12:19:56] LOGIN: user_id=9 email=jushoa@gmail.com role=nurse -> SESSION={"user_id":"9","fullname":"Muni Joshua","role":"nurse"}
+[2025-11-06 06:13:13] LOGIN: user_id=31 email=derrick@gmail.com role=doctor -> SESSION={"user_id":"31","fullname":"Tuwe derrick","role":"doctor"}
